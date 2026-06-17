@@ -1,25 +1,23 @@
 {
   "expo": {
     "name": "SplitSmart",
-    "slug": "SplitSmart",
+    "slug": "splitsmart",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "ios": {
-      "supportsTablet": true
-    },
+    "assetBundlePatterns": ["**/*"],
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
-      "predictiveBackGestureEnabled": false
+      "package": "com.splitsmart.app",
+      "permissions": [
+        "android.permission.READ_SMS",
+        "android.permission.RECEIVE_SMS"
+      ]
     },
-    "web": {
-      "favicon": "./assets/favicon.png"
+    "plugins": ["expo-dev-client"],
+    "extra": {
+      "eas": {
+        "projectId": "be54fbaf-5717-464a-a7ab-2939979a5c45"
+      }
     }
   }
 }
